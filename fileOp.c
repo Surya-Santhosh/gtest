@@ -31,20 +31,20 @@
 //******************************************************************************
 bool copying()
 {
-    uint8 ucSource = 10;
+    uint8 ucSource[5] = "10";
 
     copy(ucSource);
 
     return true;
 }
 
-bool copy(uint8 ucSource)
+bool copy(uint8 *ucSource)
 {
-    uint8 ucDestination = 0;
+    uint8 ucDestination[5] = "0";
 
-    ucDestination = ucSource;
+    ucDestination[5] = ucSource[5];
 
-    printf("%d\n", ucDestination);
+    printf("%hhn\n", ucDestination);
 
     return true;
 }

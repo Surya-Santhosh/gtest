@@ -21,12 +21,15 @@ typedef unsigned short uint16;
 typedef unsigned int uint32;
 
 //************************* Global Constants ***********************************               
+#define FILENAME           ("Test.txt")
+#define MODE               ("w")
 
 //************************* Global Variables *********************************** 
 
 //************************* Forward Declarations *******************************  
+// bool fileOperationOpen();
 bool copying();
-bool copy(uint8 ucSource);
+bool copy(uint8 *ucSource);
 
 //************************ Inline Method Implementations *********************** 
 
