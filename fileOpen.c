@@ -21,7 +21,6 @@
 //**************************** Local Variables *********************************
 
 //***************************** Local Functions ********************************
-static bool fileOperationClose(FILE *ppstFile);
 
 //*****************************.mainFunction.***********************************
 // Purpose : Add two numbers.
@@ -53,7 +52,7 @@ bool fileOperationOpen()
     return blResult;
 }
 
-static bool fileOperationClose(FILE *pstFile)
+bool fileOperationClose(FILE *pstFile)
 {
     bool blResult = false;
 

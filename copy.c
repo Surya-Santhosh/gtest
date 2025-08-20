@@ -40,11 +40,11 @@ bool copying()
 
 bool copy(uint8 *ucSource)
 {
-    uint8 ucDestination[5] = "0";
+    uint8 ucDestination[5] = "\0";
 
-    ucDestination[5] = ucSource[5];
+    strcpy ((char *) ucDestination, (char *) ucSource);
 
-    printf("%hhn\n", ucDestination);
+    printf("%s\n", ucDestination);
 
     return true;
 }
